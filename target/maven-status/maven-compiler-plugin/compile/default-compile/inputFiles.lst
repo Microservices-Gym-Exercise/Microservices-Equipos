@@ -1,0 +1,12 @@
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\controller\EquipoController.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\DataLoader.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\EquiposApplication.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\exception\GlobalExceptionHandler.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\exception\InvalidEntityException.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\exception\ResourceNotFoundException.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\exception\ServiceUnavailableException.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\model\Descripcion.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\model\Equipo.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\model\EquipoId.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\repository\EquipoRepository.java
+C:\Universidad\Semestre IX\Microservicios\Microservices-GYM\microservicio-equipos\src\main\java\co\analisys\equipos\service\EquipoService.java

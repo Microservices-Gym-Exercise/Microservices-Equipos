@@ -1,0 +1,13 @@
+co\analisys\equipos\exception\InvalidEntityException.class
+co\analisys\equipos\service\EquipoService.class
+co\analisys\equipos\model\EquipoId.class
+co\analisys\equipos\exception\ResourceNotFoundException.class
+co\analisys\equipos\model\Equipo.class
+co\analisys\equipos\DataLoader.class
+co\analisys\equipos\model\Descripcion.class
+co\analisys\equipos\controller\EquipoController.class
+co\analisys\equipos\repository\EquipoRepository.class
+co\analisys\equipos\exception\GlobalExceptionHandler$ErrorResponse.class
+co\analisys\equipos\exception\ServiceUnavailableException.class
+co\analisys\equipos\exception\GlobalExceptionHandler.class
+co\analisys\equipos\EquiposApplication.class
